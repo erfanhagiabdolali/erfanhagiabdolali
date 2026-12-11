@@ -15,12 +15,16 @@ Specialization: Software Engineering
 - Problem Solving
 - Psychology & Cinema
 
-### Tech Stack
-- HTML
-- CSS
-- JavaScript
-- Python (Learning)
+## 💻 My Skills
 
+<p align="center">
+    <code><img title="HTML5" width="24px" height="24px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/html.svg"></code>
+    <code><img title="CSS3" width="24px" height="24px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/css.svg"></code>
+    <code><img title="JavaScript" width="24px" height="24px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/javascript.svg"></code>
+    <code><img title="Python" width="24px" height="24px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/python.svg"></code>
+    <code><img title="Git" width="24px" height="24px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/git.svg"></code>
+    <code><img title="GitHub" width="24px" height="24px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"></code>
+</p>
 ---
 
 **Curious, not judgmental.**
